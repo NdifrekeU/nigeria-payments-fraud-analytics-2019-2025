@@ -1,0 +1,18 @@
+rail,year,volume_mn,value,value_unit,source_note
+MMOs,2024,17337.0,205.31,NGN_TN,CBN Annual Report 2025 via Leadership (Jul 2026)
+MMOs,2025,28741.0,372.14,NGN_TN,CBN Annual Report 2025 via Leadership (Jul 2026)
+RTGS,2024,0.38789,219.202,NGN_TN,CBN Annual Report 2025 via Leadership (Jul 2026)
+RTGS,2025,0.429388,454.601,NGN_TN,CBN Annual Report 2025 via Leadership (Jul 2026)
+PAPSS (Cross-Border),2024,0.017808,29.23,USD_MN,CBN Annual Report 2025 via THISDAY (Jul 2026)
+PAPSS (Cross-Border),2025,0.044088,143.4,USD_MN,CBN Annual Report 2025 via THISDAY (Jul 2026)
+POS Annual (NIBSS),2023,,10.74,NGN_TN,NIBSS via nibss-plc.com.ng (Apr 2026)
+POS Annual (NIBSS),2024,,18.0,NGN_TN,NIBSS via nibss-plc.com.ng (Apr 2026)
+POS Q1 (NIBSS),2024,314.03,2.62,NGN_TN,NIBSS via allAfrica/Pryme (Oct 2026); 2.6M active terminals Mar 2024
+POS Q1 (NIBSS),2025,776.94,10.52,NGN_TN,NIBSS via allAfrica/Pryme (Oct 2026); 5.9M active terminals Mar 2025
+POS Q1 (NIBSS),2026,,18.78,NGN_TN,"NIBSS via nibss-plc.com.ng (+79.03% YoY, Apr 2026)"
+All e-Payments (CBN),2025,,3458.0,NGN_TN,"CBN Annual Report 2025 (N3.458 quadrillion - all channels, NOT NIP-only)"
+National Payment Stack,2026,258.0,13.0,NGN_TN,"NIBSS 2026 early rollout (>N13T in 258M txns, replacing legacy NIP)"
+POS Jan (NIBSS/FDC),2026,,6.08,NGN_TN,"NIBSS via FDC / New Telegraph (Apr 23, 2026)"
+POS Feb (NIBSS/FDC),2026,,6.58,NGN_TN,"NIBSS via FDC / New Telegraph (Apr 23, 2026)"
+POS Mar (NIBSS/FDC),2026,,6.12,NGN_TN,"NIBSS via FDC / New Telegraph (Apr 23, 2026)"
+POS Q1 Alt (NIBSS/FDC),2025,,10.49,NGN_TN,NIBSS/FDC comparison base for +79.03% YoY (vs N10.52T Pryme)

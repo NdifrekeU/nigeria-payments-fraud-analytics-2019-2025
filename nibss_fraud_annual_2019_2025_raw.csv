@@ -1,0 +1,8 @@
+year,reported_cases,actual_loss_ngn_bn,attempted_fraud_ngn_bn,fraud_to_txn_value_pct,primary_source,audit_note
+2019,44947,2.96,,,NIBSS 2023 Annual Fraud Landscape (p.6),
+2020,101624,11.61,,,NIBSS 2023 Annual Fraud Landscape (p.6); CBN PSV 2028,COVID-19 shift to remote channels
+2021,123918,12.77,,,NIBSS 2023 Annual Fraud Landscape (p.6); CBN PSV 2028,Peak reported case count
+2022,101669,14.32,,,NIBSS 2023 Annual Fraud Landscape (p.6); CBN PSV 2028,Secondary Techpoint article misattributed 11.61B to 2022
+2023,95620,17.67,,0.0022,NIBSS 2023 Fraud Landscape; NIBSS 2024 Report,"60 of 163 institutions reported; 80,658 unique victims"
+2024,70111,52.26,86.36,0.004,NIBSS 2024 Report (Feb 2025); CBN PSV 2028 (Jun 2026),Single internal incident: N31.1B (NIBSS) / ~N30B (CBN PSV 2028)
+2025,67518,25.85,37.57,,NIBSS Jan/Jun 2026; CBN Annual Report 2025 & PSV 2028,N20B prevented; Lagos 63.43% of vol; Q4 reporting fell 34%

@@ -1,0 +1,9 @@
+year,annual_inflation_pct,dec_headline_cpi_pct,avg_ngn_per_usd,end_ngn_per_usd,real_gdp_growth_pct,source_note
+2019,11.4,,,,,World Economic Database (Dec 2026)
+2020,13.2,,,,,World Economic Database (Dec 2026)
+2021,17.0,,,,,World Economic Database (Dec 2026)
+2022,18.8,,,,,World Economic Database (Dec 2026)
+2023,24.5,,,,,World Economic Database (Dec 2026)
+2024,31.6,34.8,1478.97,1535.82,3.38,WED 2026; CBN Annual Report 2025
+2025,23.0,15.15,1518.38,1435.76,3.87,"WED 2026; CBN Annual Report 2025 (MPR 27.00%, Reserves $45.01B, GDP +3.87%)"
+2026,15.6,,,1395.4,,WED 2026 est; Live spot FX 21 Dec 2026 (1 NGN = $0.00071664)

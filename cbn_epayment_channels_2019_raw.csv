@@ -1,0 +1,13 @@
+year,channel_legacy_2019,volume,value_ngn,schema_note
+2019,Cheques,7275237,4481668348494.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,ACH/NAPS/PMS,47311582,25131998130797.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,ATM,839819922,6512612259811.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,POS,438614182,3204749863644.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,Internet (Web),103497007,478140101693.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,Mobile Money,377265208,5080961536595.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,NIP,1145785229,105222562871372.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,EBillsPay,1099805,652586389583.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,Remita,48481208,20724633755093.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,m-Cash,251490,600921460.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,Central Pay,663163,5476055244.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets
+2019,Intra-bank e-payment,90875084742,441905957714981.0,Pre-2020 CBN reporting schema; NOT directly comparable to 2020+ aggregated buckets

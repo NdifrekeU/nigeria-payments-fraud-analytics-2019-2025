@@ -1,0 +1,19 @@
+dataset,column_name,dtype,unit,description,source
+epayment_channels_cleaned.csv,period,str,"2020..2023, 2024-H1","Reporting window (Full Year = 12 mo, Half Year = 6 mo)",CBN e-Payment Statistics
+epayment_channels_cleaned.csv,channel,str,Category,One of 10 CBN payment channels (post-2020 unified schema),CBN
+epayment_channels_cleaned.csv,volume,int,Count,Number of transactions,CBN
+epayment_channels_cleaned.csv,value_ngn,float,NGN,Gross nominal transaction value in Naira,CBN
+epayment_channels_cleaned.csv,avg_ticket_ngn,float,NGN/txn,value_ngn / volume,Derived
+epayment_channels_cleaned.csv,real_val_2020_tn,float,2020 NGN Tn,value_ngn_tn / (cpi_2020_idx / 100),Derived (CPI-deflated)
+epayment_totals_real_vs_nominal.csv,cbn_published_total_val_ngn,float,NGN,CBN headline Total E-Payment row (differs from 10-ch sum!),CBN (see Audit Log)
+epayment_totals_real_vs_nominal.csv,hhi_volume / hhi_value,float,0-10000,Herfindahl-Hirschman Index of channel concentration,Derived
+fraud_risk_annual_cleaned.csv,reported_cases,int,Count,Annual fraud cases submitted to NIBSS Fraud Portal,NIBSS
+fraud_risk_annual_cleaned.csv,actual_loss_ngn_bn,float,NGN Bn,Unrecovered financial loss (headline),NIBSS / CBN PSV 2028
+fraud_risk_annual_cleaned.csv,loss_excl_nibss_31_1b,float,NGN Bn,2024 adjusted excluding NIBSS N31.1B single-entity incident,Derived sensitivity
+fraud_risk_annual_cleaned.csv,loss_excl_cbn_30_0b,float,NGN Bn,2024 adjusted excluding CBN ~N30B single internal incident,Derived sensitivity
+fraud_risk_annual_cleaned.csv,avg_loss_per_case_ngn,float,NGN/case,(actual_loss_ngn_bn * 1e9) / reported_cases,Derived
+fraud_risk_annual_cleaned.csv,loss_z_score,float,Std Dev,Standardized Z-score of annual loss (2019-2025),Derived
+nip_usd_vs_ngn_2020_2024.csv,nip_val_usd_mn,float,USD Mn,Annual NIP value in USD millions (SIIPS 2025),AfricaNenda SIIPS 2025
+pos_q1_2024_2025_cleaned.csv,val_per_term_2025_ngn,float,NGN/term,Approx monthly value per active POS terminal,NIBSS / Pryme
+fraud_channel_vulnerability_2023.csv,fraud_rate_per_1000,float,per 1k txns,"Fraud cases per 1,000 transactions (1M-txn empirical study)",ISRG 2026 / NIBSS 2023
+financial_inclusion_efina_cleaned.csv,vs_formal_target_pp,float,pp,Formal inclusion % minus NFIS 3.0 target (70%),Derived vs EFInA

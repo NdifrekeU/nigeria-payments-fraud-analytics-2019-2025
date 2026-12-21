@@ -1,0 +1,5 @@
+year,edition,overall_inclusion_pct,formal_inclusion_pct,excluded_pct,dfs_usage_pct,formal_credit_pct,women_formal_pct,source_note
+2020,Launch (Jun 2021),64.0,51.0,36.0,34.0,,,EFInA A2F 2020 initial release (pre-revision)
+2020,Restated (Current),68.0,56.0,32.0,34.0,,,EFInA restated alongside A2F 2023 & 2026
+2023,Official,74.0,64.0,26.0,45.0,6.0,,EFInA A2F 2023 (revised NBS weights for Lagos/Kano)
+2026,Official,79.0,73.0,21.0,64.4,10.0,67.0,"EFInA A2F 2026 (Sep 2026; 94.2M included, 87.2M formal; Urban 85% vs Rural 58% formal)"
